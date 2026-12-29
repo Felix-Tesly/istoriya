@@ -1,0 +1,17 @@
+{
+  "name": "История с азов — план подготовки преподавателя",
+  "short_name": "История с азов",
+  "description": "План самостоятельной подготовки преподавателя истории: календарь на 36 недель, модули, теория блока 0, практикум, контрольные точки и чек-листы.",
+  "lang": "ru",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F1EFE8",
+  "theme_color": "#28655A",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
